@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Tourisme Madagascar</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav>
+        <h1>Madagascar Tour</h1>
+    
+        <div class="menu-toggle">☰</div>
+    
+        <ul class="nav-links">
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#galerie">Galerie</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero fade-in">
+    <section id="destinations" class="destinations fade-in">
+    <section id="galerie" class="galerie fade-in">
+    <section id="contact" class="contact fade-in">
+
+<!-- DESTINATIONS -->
+<section id="destinations" class="destinations">
+    <h2>Destinations populaires</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://via.placeholder.com/300" alt="">
+            <h3>Nosy Be</h3>
+            <p>Plages paradisiaques et eaux turquoise.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300" alt="">
+            <h3>Isalo</h3>
+            <p>Paysages spectaculaires et randonnées.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300" alt="">
+            <h3>Avenue des Baobabs</h3>
+            <p>Un lieu emblématique de Madagascar.</p>
+        </div>
+    </div>
+</section>
+
+<!-- GALERIE -->
+<section id="galerie" class="galerie">
+    <h2>Galerie</h2>
+    <div class="images">
+        <img src="https://via.placeholder.com/200">
+        <img src="https://via.placeholder.com/200">
+        <img src="https://via.placeholder.com/200">
+        <img src="https://via.placeholder.com/200">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <form>
+        <input type="text" placeholder="Nom">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Message"></textarea>
+        <button>Envoyer</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Madagascar Tour - Tous droits réservés</p>
+</footer>
+
+<script>
+    const elements = document.querySelectorAll(".fade-in");
+    
+    function showOnScroll() {
+        const triggerBottom = window.innerHeight * 0.8;
+    
+        elements.forEach(el => {
+            const boxTop = el.getBoundingClientRect().top;
+    
+            if (boxTop < triggerBottom) {
+                el.classList.add("visible");
+            }
+        });
+    }
+    
+    window.addEventListener("scroll", showOnScroll);
+    </script>
+</body>
+</html>
